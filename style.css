@@ -1,0 +1,510 @@
+/* =========================
+   BODY
+========================= */
+
+body {
+    background-image: url("images/ecocount.png");
+    background-size: cover;
+    background-position: left;
+    background-attachment: fixed;
+    color: #1E293B;
+}
+
+
+/* =========================
+   HEADINGS
+========================= */
+
+h1 {
+    color: #8B5CF6;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero-section {
+    text-align: center;
+    padding: 50px;
+}
+
+.hero-section h3 {
+    color: lightgray;
+}
+
+.hero-section p {
+    color: white;
+    font-size: 22px;
+    font-weight: 500;
+}
+
+
+/* =========================
+   GENERAL PARAGRAPHS
+========================= */
+
+p {
+    text-align: center;
+}
+
+
+/* =========================
+   PROFILE IMAGE
+========================= */
+
+.profile-img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid violet;
+    margin-bottom: 20px;
+}
+
+
+/* =========================
+   GENERAL CARD
+========================= */
+
+.card {
+    border-radius: 15px;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    background: rgba(255, 255, 255, 0.8) !important;
+    backdrop-filter: blur(8px);
+}
+
+
+/* =========================
+   ABOUT
+========================= */
+
+#about h2 {
+    color: violet;
+}
+
+#about .card {
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+#about .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 15px violet;
+}
+
+
+/* =========================
+   SKILLS
+========================= */
+
+#skills h2 {
+    color: violet;
+}
+
+#skills .card {
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+#skills .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 15px violet;
+}
+
+
+/* =========================
+   PROJECTS
+========================= */
+
+#projects h2 {
+    color: violet;
+}
+
+#projects .card {
+    transition: 0.4s;
+}
+
+#projects .card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px violet;
+}
+
+#projects .row {
+    justify-content: center;
+}
+
+
+/* =========================
+   STATS
+========================= */
+
+.stats-section .col-md-3 {
+    background: transparent;
+    padding: 0;
+    border-radius: 0;
+}
+
+.stats-section h2 {
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.stats-section p {
+    color: #E5E7EB;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact-details {
+    text-align: center;
+    padding: 20px;
+}
+
+.contact-details h2 {
+    color: violet;
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.contact-details h3,
+.contact-details h4 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+.contact-details p {
+    font-size: 20px;
+    margin: 10px 0;
+    color: white;
+}
+
+
+/* =========================
+   TECH SECTION
+========================= */
+
+.tech-heading {
+    margin-bottom: 0 !important;
+}
+
+.tech-text {
+    margin-top: 0 !important;
+}
+
+
+/* =========================
+   CERTIFICATIONS
+========================= */
+
+.certifications-section {
+    padding: 60px 4%;
+}
+
+.certifications-section h2 {
+    text-align: center;
+    color: #e879f9;
+    font-size: 48px;
+    margin-bottom: 45px;
+}
+
+
+/* Certification grid */
+
+.certifications-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    align-items: stretch;
+}
+
+
+/* Certification card */
+
+.certification-card {
+    background: #202427;
+    color: white;
+
+    padding: 30px;
+    border-radius: 28px;
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+
+    min-height: 220px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    box-sizing: border-box;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+
+/* Certification card hover */
+
+.certification-card:hover {
+    transform: translateY(-10px);
+
+    border-color: #e879f9;
+
+    box-shadow:
+        0 0 10px rgba(232, 121, 249, 0.6),
+        0 0 25px rgba(232, 121, 249, 0.5),
+        0 0 40px rgba(232, 121, 249, 0.35);
+}
+
+
+/* Certification title */
+
+.certification-card h3 {
+    color: #ffffff;
+    font-size: 27px;
+    line-height: 1.25;
+    margin: 0 0 15px;
+}
+
+
+/* Certification description */
+
+.certification-card p {
+    color: #d1d5db;
+    font-size: 18px;
+    margin: 0 0 20px;
+    text-align: center;
+}
+
+
+/* Certificate button */
+
+.certificate-btn {
+    display: block;
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 12px 20px;
+
+    background: #1677ff;
+    color: white;
+
+    text-align: center;
+    text-decoration: none;
+
+    border-radius: 9px;
+
+    font-size: 18px;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+/* Certificate button hover */
+
+.certificate-btn:hover {
+    background: #0d63d8;
+    color: white;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   EDUCATION
+========================= */
+
+#education {
+    padding: 80px 0;
+}
+
+#education h5 {
+    color: violet;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+#education h1 {
+    color: violet !important;
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 50px;
+}
+
+.education-card {
+    background: linear-gradient(to right, #1c232b, #20262e);
+
+    border: 1px solid rgba(255, 255, 255, 0.1);
+
+    border-radius: 25px;
+
+    padding: 30px;
+    margin-bottom: 30px;
+
+    color: white;
+
+    transition: 0.4s;
+}
+
+.education-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 0 10px rgba(232, 121, 249, 0.6),
+        0 0 25px rgba(232, 121, 249, 0.4);
+}
+
+.education-card h3 {
+    margin-top: 20px;
+    margin-bottom: 15px;
+
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.education-card p {
+    color: #00d4ff;
+    font-size: 22px;
+}
+
+.education-card h2 {
+    color: violet;
+
+    margin-top: 20px;
+
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.education-card small {
+    color: #cbd5e1;
+    font-size: 22px;
+}
+
+
+/* =========================
+   BADGES
+========================= */
+
+.badge {
+    background: linear-gradient(
+        90deg,
+        violet,
+        #00d4ff
+    );
+
+    color: white;
+
+    padding: 10px 20px;
+
+    border-radius: 30px;
+
+    font-size: 15px;
+    font-weight: 600;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer-section {
+    margin-top: 80px;
+
+    padding: 40px 80px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 20px;
+
+    color: white;
+}
+
+.footer-left h3 {
+    color: violet;
+    font-weight: bold;
+}
+
+.footer-left p {
+    color: #cbd5e1;
+}
+
+.footer-center p {
+    color: #cbd5e1;
+    margin: 0;
+}
+
+.footer-right {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.footer-right a {
+    text-decoration: none;
+
+    font-size: 15px;
+
+    margin-left: 15px;
+
+    transition: 0.3s;
+}
+
+.footer-right a:hover {
+    transform: translateY(-5px);
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1000px) {
+
+    .certifications-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .certifications-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .certifications-section h2 {
+        font-size: 38px;
+    }
+
+}
